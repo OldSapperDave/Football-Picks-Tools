@@ -17,19 +17,15 @@ LV @ CLE -4.5
 CAR @ TB -3
 
 === DRAFTKINGS ===
-CHI @ DET -2.5
-PHI @ DAL -8.5
-KC @ BUF -3
-DEN @ PIT +4.5
 ATL @ MIN -7
 BAL @ HOU -6.5
-NO @ CIN -10
-NYG @ IND +6
-TEN @ JAX -14.5
-NYJ @ MIA +4.5
-NE @ LAC +2.5
+NO @ CIN -9.5
+NYG @ IND +5.5
+TEN @ JAX -14
+NYJ @ MIA +5.5
+NE @ LAC +3
 WAS @ ARI +6.5
-SEA @ SF -3
+SEA @ SF +1.5
 LV @ CLE -4.5
 CAR @ TB -3
 
