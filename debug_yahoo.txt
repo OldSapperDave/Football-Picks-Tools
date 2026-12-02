@@ -50,11 +50,11 @@ Playoffs:
 3
 4
 Status
-INCOMPLETE
+COMPLETE
 Picks Saved
-0 of 14
+14 of 14
 Tiebreakers
-Not Entered
+Entered
 Available Confidence Points
 1
 2

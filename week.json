@@ -97,7 +97,7 @@
     "GB@NO": 6.5,
     "LAC@TB": -7.0,
     "SF@NYG": 6.5,
-    "WAS@TEN": 5.0,
+    "WAS@TEN": 4.5,
     "PHI@ARI": 4.5,
     "MIA@DEN": -16.5,
     "BUF@NE": 9.5,
@@ -140,7 +140,7 @@
   "totals": {
     "KC@LAR": 43.0,
     "DET@ATL": 54.5,
-    "JAX@CHI": 47.0,
+    "JAX@CHI": 46.5,
     "CIN@CLE": 43.0,
     "GB@NO": 43.5,
     "LAC@TB": 40.5,
@@ -149,8 +149,8 @@
     "PHI@ARI": 38.0,
     "MIA@DEN": 36.5,
     "BUF@NE": 43.0,
-    "CAR@MIN": 44.0,
-    "HOU@PIT": 40.0,
+    "CAR@MIN": 43.5,
+    "HOU@PIT": 39.5,
     "DAL@SEA": 51.5
   },
   "dvoa": {
@@ -203,7 +203,7 @@
     "HOU@PIT": -0.5,
     "DAL@SEA": -5.0
   },
-  "pulled_at": "2026-12-02 01:57",
+  "pulled_at": "2026-12-02 09:36",
   "yahoo_source": "league page (cookie)",
   "dvoa_season": "2026"
 }
