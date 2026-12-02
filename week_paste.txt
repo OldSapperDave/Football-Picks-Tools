@@ -1,64 +1,65 @@
 === YAHOO ===
-GB @ LAR -2.5
-CHI @ DET +2.5
-PHI @ DAL -8.5
-KC @ BUF -3
-DEN @ PIT +3
-NO @ CIN -10
-NYG @ IND +6.5
-NYJ @ MIA +3.5
-ATL @ MIN -6.5
-TEN @ JAX -14.5
-BAL @ HOU -6.5
-NE @ LAC -1.5
-WAS @ ARI +7.5
-SEA @ SF -3
-LV @ CLE -4.5
-CAR @ TB -3
+KC @ LAR +2.5
+DET @ ATL +5.5
+JAX @ CHI -3.5
+CIN @ CLE +7.5
+WAS @ TEN +5.5
+GB @ NO +7
+SF @ NYG +6
+LAC @ TB -6.5
+MIA @ DEN -15.5
+PHI @ ARI +4.5
+CAR @ MIN -6.5
+BUF @ NE +9.5
+HOU @ PIT +2.5
+DAL @ SEA -6.5
 
 === DRAFTKINGS ===
-ATL @ MIN -7
-BAL @ HOU -6.5
-NO @ CIN -9.5
-NYG @ IND +5.5
-TEN @ JAX -14
-NYJ @ MIA +5.5
-NE @ LAC +3
-WAS @ ARI +6.5
-SEA @ SF +1.5
-LV @ CLE -4.5
-CAR @ TB -3
+KC @ LAR +2.5
+DET @ ATL +5.5
+JAX @ CHI -3.5
+CIN @ CLE +6.5
+GB @ NO +6.5
+LAC @ TB -7
+SF @ NYG +6.5
+WAS @ TEN +4.5
+PHI @ ARI +4.5
+MIA @ DEN -16.5
+BUF @ NE +9.5
+CAR @ MIN -6.5
+HOU @ PIT +2.5
+DAL @ SEA -6.5
 
 === DVOA ===
-SF 40.0%
-BUF 30.1%
-CIN 30.0%
-JAX 26.7%
-SEA 21.6%
-LAR 20.6%
-KC 16.0%
-DEN 14.8%
-CHI 12.7%
-DET 12.2%
-HOU 11.4%
-TB 8.5%
-GB 7.1%
-MIN 6.5%
-DAL 5.7%
-PIT 0.7%
-WAS -0.3%
-NE -0.6%
-CAR -0.8%
-NYG -5.6%
-BAL -8.8%
-ATL -11.0%
-NYJ -11.4%
-ARI -14.1%
-LV -16.7%
-CLE -17.3%
-PHI -19.9%
-IND -26.0%
-NO -27.6%
-MIA -32.4%
-LAC -32.6%
-TEN -35.6%
+SF 38.6%
+CIN 28.8%
+BUF 26.0%
+JAX 25.1%
+LAR 22.2%
+SEA 18.8%
+KC 17.0%
+DET 12.7%
+CHI 12.5%
+HOU 10.6%
+DEN 10.2%
+MIN 9.8%
+GB 5.6%
+PIT 5.4%
+DAL 4.5%
+CAR 3.3%
+NE 2.6%
+TB 0.7%
+WAS 0.5%
+NYG -5.2%
+BAL -6.4%
+NYJ -8.7%
+ATL -11.3%
+LV -14.0%
+ARI -15.8%
+CLE -16.7%
+PHI -19.3%
+IND -24.7%
+NO -27.1%
+TEN -33.7%
+MIA -35.9%
+LAC -36.9%
