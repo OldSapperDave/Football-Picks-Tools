@@ -15,19 +15,19 @@ HOU @ PIT +2.5
 DAL @ SEA -6.5
 
 === DRAFTKINGS ===
-DET @ ATL +5.5
+DET @ ATL +6.5
 JAX @ CHI -3
 CIN @ CLE +7
 GB @ NO +5.5
 LAC @ TB -6
 SF @ NYG +6.5
 WAS @ TEN +3.5
-PHI @ ARI +4.5
+PHI @ ARI +3.5
 MIA @ DEN -16.5
 BUF @ NE +8.5
 CAR @ MIN -7
-HOU @ PIT +2.5
-DAL @ SEA -6.5
+HOU @ PIT +1.5
+DAL @ SEA -7
 
 === DVOA ===
 SF 38.6%
