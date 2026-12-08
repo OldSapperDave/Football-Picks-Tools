@@ -50,11 +50,11 @@ Playoffs:
 3
 4
 Status
-COMPLETE
+INCOMPLETE
 Picks Saved
-14 of 14
+0 of 15
 Tiebreakers
-Entered
+Not Entered
 Available Confidence Points
 1
 2
@@ -70,6 +70,7 @@ Available Confidence Points
 12
 13
 14
+15
 
 Deadline: 5 minutes before each game
 
@@ -90,127 +91,10 @@ Underdog
 
 matchup information
 	
-Kansas City
+Minnesota
 	
 	vs	
-	@Los Angeles (LAR)	1.5	2.5	2.5	2.5	
-Incorrect
-KC 17, LAR 10	12
-
-matchup information
-	
-Detroit
-	
-	vs	
-	@Atlanta	4.5	5.5	5.5	5.5	
-Incorrect
-Det 20, Atl 12	7
-
-matchup information
-	
-@Chicago
-	
-	vs	
-	Jacksonville	3.5	3.5	3.5	3.5	
-Correct
-Chi 27, Jax 9	10
-
-matchup information
-	
-Cincinnati
-	
-	vs	
-	@Cleveland	8.5	7.5	6.5	6.5	
-Correct
-Cle 27, Cin 10	13
-
-matchup information
-	
-Washington
-	
-	vs	
-	@Tennessee	5.5	5.5	4.5	4.5	
-Correct
-Ten 27, Was 20	3
-
-matchup information
-	
-Green Bay
-	
-	vs	
-	@New Orleans	6.5	7.0	6.5	6.5	
-Incorrect
-GB 33, NO 20	9
-
-matchup information
-	
-San Francisco
-	
-	vs	
-	@New York (NYG)	5.5	6.0	6.5	6.5	
-Incorrect
-SF 33, NYG 23	4
-
-matchup information
-	
-@Tampa Bay
-	
-	vs	
-	Los Angeles (LAC)	6.5	6.5	7.0	7.0	
-Correct
-TB 20, LAC 12	2
-
-matchup information
-	
-@Denver
-	
-	vs	
-	Miami	15.5	15.5	16.5	16.5	
-Correct
-Den 41, Mia 10	8
-
-matchup information
-	
-Philadelphia
-	
-	vs	
-	@Arizona	3.5	4.5	4.5	4.5	
-Correct
-Ari 39, Phi 38	5
-
-matchup information
-	
-@Minnesota
-	
-	vs	
-	Carolina	5.5	6.5	6.5	6.5	
-Correct
-Min 30, Car 17	11
-
-matchup information
-	
-Buffalo
-	
-	vs	
-	@New England	10.5	9.5	9.5	9.5	
-Correct
-NE 26, Buf 24	1
-
-matchup information
-	
-Houston
-	
-	vs	
-	@Pittsburgh	3.0	2.5	2.5	2.5	
-Correct
-Pit 13, Hou 10	6
-
-matchup information
-	
-@Seattle
-	
-	vs	
-	Dallas	6.5	6.5	6.5	6.5	Mon 12/07 08:15 PM	
+	@New England	5.5	5.5	--	--	Thu 12/10 08:15 PM	
 -
 1
 2
@@ -226,64 +110,466 @@ matchup information
 12
 13
 14
+15
 
-Bold = Winning Team (Spread)	TOTAL POINTS	59
-Tiebreaker 1 Deadline Mon, Dec 7 8:10 pm EST (DAL@SEA); Sun, Dec 6 8:20 pm EST (HOU@PIT)
+
+matchup information
+	
+Kansas City
+	
+	vs	
+	@Cincinnati	1.5	2.5	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Cleveland
+	
+	vs	
+	Atlanta	3.5	4.5	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Detroit
+	
+	vs	
+	Tennessee	10.0	8.5	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+Chicago
+	
+	vs	
+	@Miami	17.5	17.0	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+Denver
+	
+	vs	
+	@New York (NYJ)	3.5	3.0	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Philadelphia
+	
+	vs	
+	Indianapolis	3.5	3.0	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+Houston
+	
+	vs	
+	@Washington	3.5	2.5	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Carolina
+	
+	vs	
+	New Orleans	5.5	5.5	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Baltimore
+	
+	vs	
+	Tampa Bay	2.5	2.5	--	--	Sun 12/13 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Las Vegas
+	
+	vs	
+	Los Angeles (LAC)	3.5	3.5	--	--	Sun 12/13 04:05 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@San Francisco
+	
+	vs	
+	Los Angeles (LAR)	4.5	6.5	--	--	Sun 12/13 04:25 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Seattle
+	
+	vs	
+	New York (NYG)	7.0	7.5	--	--	Sun 12/13 04:25 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+Buffalo
+	
+	vs	
+	@Green Bay	2.5	2.5	--	--	Sun 12/13 08:20 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+
+matchup information
+	
+@Jacksonville
+	
+	vs	
+	Pittsburgh	6.5	6.5	--	--	Mon 12/14 08:15 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+Bold = Winning Team (Spread)	TOTAL POINTS	0
+Tiebreaker 1 Deadline Mon, Dec 14 8:10 pm EST (PIT@JAX); Sun, Dec 13 8:20 pm EST (BUF@GB)
 
 Predict the scores for these games:
 
-Dallas		@		Seattle
-Houston	21	@	79	Pittsburgh
-Tiebreaker 2 Deadline Thu, Dec 3 8:10 pm EST
-Who will score the MOST points this week?	Chicago
-Who will score the FEWEST points this week?	Los Angeles (LAC)
+Pittsburgh		@		Jacksonville
+Buffalo		@		Green Bay
+Tiebreaker 2 Deadline Thu, Dec 10 8:10 pm EST
+Who will score the MOST points this week?	
+Select Team
+Atlanta
+Baltimore
+Buffalo
+Carolina
+Chicago
+Cincinnati
+Cleveland
+Denver
+Detroit
+Green Bay
+Houston
+Indianapolis
+Jacksonville
+Kansas City
+Las Vegas
+Los Angeles (LAC)
+Los Angeles (LAR)
+Miami
+Minnesota
+New England
+New Orleans
+New York (NYG)
+New York (NYJ)
+Philadelphia
+Pittsburgh
+San Francisco
+Seattle
+Tampa Bay
+Tennessee
+Washington
+
+Who will score the FEWEST points this week?	
+Select Team
+Atlanta
+Baltimore
+Buffalo
+Carolina
+Chicago
+Cincinnati
+Cleveland
+Denver
+Detroit
+Green Bay
+Houston
+Indianapolis
+Jacksonville
+Kansas City
+Las Vegas
+Los Angeles (LAC)
+Los Angeles (LAR)
+Miami
+Minnesota
+New England
+New Orleans
+New York (NYG)
+New York (NYJ)
+Philadelphia
+Pittsburgh
+San Francisco
+Seattle
+Tampa Bay
+Tennessee
+Washington
 
 Deadline: 5 minutes before each game
 
 Save Picks Cancel
 
 My Score
-Week 13
-59 pts
-9-4
+Week 14
+NA
+0-0
 Total Points
 732 pts
 Rank
 5/10
 W-L
-93-94
-Pick Distribution - Week 13
+93-95
+Pick Distribution - Week 14
 Game	Pick Distribution
-Kansas City (-2.5)	53%	 
-@ Los Angeles (LAR)	47%	 
-Detroit (-5.5)	90%	 
-@ Atlanta	10%	 
-@ Chicago (-3.5)	64%	 
-Jacksonville	36%	 
-Cincinnati (-6.5)	74%	 
-@ Cleveland	26%	 
-Washington (-4.5)	75%	 
-@ Tennessee	25%	 
-Green Bay (-6.5)	79%	 
-@ New Orleans	21%	 
-San Francisco (-6.5)	70%	 
-@ New York (NYG)	30%	 
-@ Tampa Bay (-7.0)	69%	 
-Los Angeles (LAC)	31%	 
-@ Denver (-16.5)	37%	 
-Miami	63%	 
-Philadelphia (-4.5)	77%	 
-@ Arizona	23%	 
-@ Minnesota (-6.5)	69%	 
-Carolina	31%	 
-Buffalo (-9.5)	64%	 
-@ New England	36%	 
-Houston (-2.5)	49%	 
-@ Pittsburgh	51%	 
-@ Seattle (-6.5)	65%	 
-Dallas	35%	 
+Minnesota (-5.5)	58%	 
+@ New England	42%	 
+Kansas City (-2.5)	72%	 
+@ Cincinnati	28%	 
+@ Cleveland (-4.5)	85%	 
+Atlanta	15%	 
+@ Detroit (-8.5)	79%	 
+Tennessee	21%	 
+Chicago (-17.0)	67%	 
+@ Miami	33%	 
+Denver (-3.0)	81%	 
+@ New York (NYJ)	19%	 
+@ Philadelphia (-3.0)	80%	 
+Indianapolis	20%	 
+Houston (-2.5)	57%	 
+@ Washington	43%	 
+@ Carolina (-5.5)	82%	 
+New Orleans	18%	 
+@ Baltimore (-2.5)	56%	 
+Tampa Bay	44%	 
+@ Las Vegas (-3.5)	85%	 
+Los Angeles (LAC)	15%	 
+@ San Francisco (-6.5)	77%	 
+Los Angeles (LAR)	23%	 
+@ Seattle (-7.5)	69%	 
+New York (NYG)	31%	 
+Buffalo (-2.5)	72%	 
+@ Green Bay	28%	 
+@ Jacksonville (-6.5)	68%	 
+Pittsburgh	32%	 
 Strategy Tips from PoolGenius
-Week 13 pick analysis
+Week 14 pick analysis
 How to win pick'em pools
 What winning entries look like
 Why pool size matters
