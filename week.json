@@ -1,18 +1,18 @@
 {
   "yahoo": {
-    "MIN@NE": 5.5,
+    "MIN@NE": 4.5,
     "KC@CIN": 2.5,
-    "ATL@CLE": -4.5,
-    "TEN@DET": -8.5,
-    "CHI@MIA": 17.0,
-    "DEN@NYJ": 3.0,
-    "IND@PHI": -3.0,
+    "ATL@CLE": -4.0,
+    "TEN@DET": -8.0,
+    "CHI@MIA": 16.5,
+    "DEN@NYJ": 2.5,
+    "IND@PHI": -2.5,
     "HOU@WAS": 2.5,
     "NO@CAR": -5.5,
     "TB@BAL": -2.5,
-    "LAC@LV": -3.5,
-    "LAR@SF": -6.5,
-    "NYG@SEA": -7.5,
+    "LAC@LV": -3.0,
+    "LAR@SF": -6.0,
+    "NYG@SEA": -7.0,
     "BUF@GB": 2.5,
     "PIT@JAX": -6.5
   },
@@ -80,15 +80,15 @@
   },
   "dk": {
     "MIN@NE": 4.5,
-    "ATL@CLE": -4.5,
+    "ATL@CLE": -3.5,
     "TB@BAL": -2.5,
     "NO@CAR": -5.5,
     "CHI@MIA": 16.5,
     "KC@CIN": 2.5,
     "DEN@NYJ": 3.0,
     "TEN@DET": -7.5,
-    "HOU@WAS": 2.5,
-    "IND@PHI": -3.0,
+    "HOU@WAS": 3.0,
+    "IND@PHI": -2.5,
     "LAC@LV": -3.0,
     "LAR@SF": -5.5,
     "NYG@SEA": -7.0,
@@ -96,8 +96,8 @@
     "PIT@JAX": -6.5
   },
   "consensus": {
-    "MIN@NE": 5.0,
-    "ATL@CLE": -4.5,
+    "MIN@NE": 4.5,
+    "ATL@CLE": -4.0,
     "TB@BAL": -2.5,
     "NO@CAR": -5.5,
     "CHI@MIA": 17.0,
@@ -105,9 +105,9 @@
     "DEN@NYJ": 2.5,
     "TEN@DET": -8.0,
     "HOU@WAS": 2.5,
-    "IND@PHI": -3.0,
+    "IND@PHI": -2.5,
     "LAC@LV": -3.0,
-    "LAR@SF": -6.0,
+    "LAR@SF": -6.5,
     "NYG@SEA": -7.0,
     "BUF@GB": 2.5,
     "PIT@JAX": -6.5
@@ -122,7 +122,7 @@
     "DEN@NYJ": 2.5,
     "TEN@DET": -8.5,
     "HOU@WAS": 3.0,
-    "IND@PHI": -3.0,
+    "IND@PHI": -2.5,
     "LAC@LV": -3.0,
     "LAR@SF": -6.5,
     "NYG@SEA": -7.0,
@@ -151,7 +151,7 @@
     "ATL@CLE": 36.0,
     "TB@BAL": 43.5,
     "NO@CAR": 45.5,
-    "CHI@MIA": 43.0,
+    "CHI@MIA": 42.5,
     "KC@CIN": 47.5,
     "DEN@NYJ": 42.5,
     "TEN@DET": 54.5,
@@ -161,7 +161,7 @@
     "LAR@SF": 46.5,
     "NYG@SEA": 40.5,
     "BUF@GB": 49.5,
-    "PIT@JAX": 40.0
+    "PIT@JAX": 39.5
   },
   "dvoa": {
     "SF": 38.8,
@@ -214,7 +214,7 @@
     "BUF@GB": 4.5,
     "PIT@JAX": -3.5
   },
-  "pulled_at": "2026-12-08 22:42",
+  "pulled_at": "2026-12-09 14:06",
   "yahoo_source": "league page (cookie)",
   "dvoa_season": "2026"
 }
