@@ -18,114 +18,114 @@
   },
   "yahoo_pick_pct": {
     "MIN@NE": {
-      "MIN": 58,
-      "NE": 42
+      "MIN": 81,
+      "NE": 19
     },
     "KC@CIN": {
-      "KC": 72,
-      "CIN": 28
+      "KC": 70,
+      "CIN": 30
     },
     "ATL@CLE": {
-      "ATL": 15,
-      "CLE": 85
+      "CLE": 93,
+      "ATL": 7
     },
     "TEN@DET": {
-      "TEN": 21,
-      "DET": 79
+      "DET": 99,
+      "TEN": 1
     },
     "CHI@MIA": {
-      "CHI": 67,
-      "MIA": 33
+      "CHI": 99,
+      "MIA": 1
     },
     "DEN@NYJ": {
-      "DEN": 81,
-      "NYJ": 19
+      "DEN": 95,
+      "NYJ": 5
     },
     "IND@PHI": {
-      "IND": 20,
-      "PHI": 80
+      "PHI": 92,
+      "IND": 8
     },
     "HOU@WAS": {
-      "HOU": 57,
-      "WAS": 43
+      "HOU": 78,
+      "WAS": 22
     },
     "NO@CAR": {
-      "NO": 18,
-      "CAR": 82
+      "CAR": 96,
+      "NO": 4
     },
     "TB@BAL": {
-      "TB": 44,
-      "BAL": 56
+      "BAL": 62,
+      "TB": 38
     },
     "LAC@LV": {
-      "LAC": 15,
-      "LV": 85
+      "LV": 92,
+      "LAC": 8
     },
     "LAR@SF": {
-      "LAR": 23,
-      "SF": 77
+      "SF": 93,
+      "LAR": 7
     },
     "NYG@SEA": {
-      "NYG": 31,
-      "SEA": 69
+      "SEA": 92,
+      "NYG": 8
     },
     "BUF@GB": {
-      "BUF": 72,
-      "GB": 28
+      "BUF": 80,
+      "GB": 20
     },
     "PIT@JAX": {
-      "PIT": 32,
-      "JAX": 68
+      "JAX": 87,
+      "PIT": 13
     }
   },
   "dk": {
     "MIN@NE": 4.5,
-    "ATL@CLE": -3.5,
+    "ATL@CLE": -3.0,
     "TB@BAL": -2.5,
     "NO@CAR": -5.5,
-    "CHI@MIA": 16.5,
+    "CHI@MIA": 15.5,
     "KC@CIN": 2.5,
     "DEN@NYJ": 3.0,
-    "TEN@DET": -7.5,
+    "TEN@DET": -9.5,
     "HOU@WAS": 3.0,
     "IND@PHI": -2.5,
-    "LAC@LV": -3.0,
+    "LAC@LV": -2.5,
     "LAR@SF": -5.5,
-    "NYG@SEA": -7.0,
+    "NYG@SEA": -7.5,
     "BUF@GB": 2.5,
     "PIT@JAX": -6.5
   },
   "consensus": {
     "MIN@NE": 4.5,
-    "ATL@CLE": -4.0,
+    "ATL@CLE": -3.0,
     "TB@BAL": -2.5,
     "NO@CAR": -5.5,
-    "CHI@MIA": 17.0,
+    "CHI@MIA": 15.5,
     "KC@CIN": 2.5,
     "DEN@NYJ": 2.5,
-    "TEN@DET": -8.0,
-    "HOU@WAS": 2.5,
+    "TEN@DET": -9.5,
+    "HOU@WAS": 3.0,
     "IND@PHI": -2.5,
-    "LAC@LV": -3.0,
-    "LAR@SF": -6.5,
-    "NYG@SEA": -7.0,
+    "LAC@LV": -2.5,
+    "LAR@SF": -6.0,
+    "NYG@SEA": -7.5,
     "BUF@GB": 2.5,
     "PIT@JAX": -6.5
   },
   "pinnacle": {
-    "MIN@NE": 5.0,
-    "ATL@CLE": -4.5,
-    "TB@BAL": -2.5,
+    "MIN@NE": 4.5,
+    "ATL@CLE": -3.5,
+    "TB@BAL": -1.0,
     "NO@CAR": -5.5,
-    "CHI@MIA": 17.5,
+    "CHI@MIA": 16.5,
     "KC@CIN": 2.5,
     "DEN@NYJ": 2.5,
-    "TEN@DET": -8.5,
+    "TEN@DET": -10.5,
     "HOU@WAS": 3.0,
     "IND@PHI": -2.5,
-    "LAC@LV": -3.0,
-    "LAR@SF": -6.5,
-    "NYG@SEA": -7.0,
+    "LAC@LV": -2.5,
+    "LAR@SF": -6.0,
+    "NYG@SEA": -7.5,
     "BUF@GB": 2.5,
     "PIT@JAX": -6.5
   },
@@ -147,21 +147,21 @@
     "PIT@JAX": "2026-12-15T01:15:00Z"
   },
   "totals": {
-    "MIN@NE": 39.5,
-    "ATL@CLE": 36.0,
+    "MIN@NE": 40.0,
+    "ATL@CLE": 35.5,
     "TB@BAL": 43.5,
     "NO@CAR": 45.5,
-    "CHI@MIA": 42.5,
-    "KC@CIN": 47.5,
+    "CHI@MIA": 40.5,
+    "KC@CIN": 47.0,
     "DEN@NYJ": 42.5,
     "TEN@DET": 54.5,
     "HOU@WAS": 45.0,
-    "IND@PHI": 41.5,
-    "LAC@LV": 44.0,
+    "IND@PHI": 42.0,
+    "LAC@LV": 43.5,
     "LAR@SF": 46.5,
     "NYG@SEA": 40.5,
     "BUF@GB": 49.5,
-    "PIT@JAX": 39.5
+    "PIT@JAX": 38.5
   },
   "dvoa": {
     "SF": 38.8,
@@ -199,22 +199,22 @@
   },
   "ftn_proj": {
     "MIN@NE": 4.0,
-    "HOU@WAS": -0.5,
+    "HOU@WAS": 0.0,
     "TB@BAL": -3.0,
-    "DEN@NYJ": 3.5,
-    "NO@CAR": -8.5,
-    "ATL@CLE": -4.0,
+    "DEN@NYJ": 3.0,
+    "NO@CAR": -9.0,
+    "ATL@CLE": -3.5,
     "CHI@MIA": 15.0,
     "IND@PHI": -5.0,
-    "TEN@DET": -13.0,
+    "TEN@DET": -12.0,
     "KC@CIN": -3.5,
-    "LAC@LV": -5.0,
+    "LAC@LV": -6.5,
     "NYG@SEA": -9.5,
-    "LAR@SF": -5.0,
-    "BUF@GB": 4.5,
-    "PIT@JAX": -3.5
+    "LAR@SF": -4.5,
+    "BUF@GB": 4.0,
+    "PIT@JAX": -4.5
   },
-  "pulled_at": "2026-12-09 14:06",
-  "yahoo_source": "league page (cookie)",
+  "pulled_at": "2026-12-10 15:09",
+  "yahoo_source": "public distribution page",
   "dvoa_season": "2026"
 }
