@@ -16,7 +16,6 @@ BUF @ GB +2.5
 PIT @ JAX -6.5
 
 === DRAFTKINGS ===
-MIN @ NE +4.5
 ATL @ CLE -3
 TB @ BAL -2.5
 NO @ CAR -5.5
@@ -25,10 +24,10 @@ KC @ CIN +2.5
 DEN @ NYJ +3
 TEN @ DET -9.5
 HOU @ WAS +3
-IND @ PHI -2.5
-LAC @ LV -2.5
+IND @ PHI -3
+LAC @ LV -3
 LAR @ SF -5.5
-NYG @ SEA -7.5
+NYG @ SEA -8.5
 BUF @ GB +2.5
 PIT @ JAX -6.5
 
