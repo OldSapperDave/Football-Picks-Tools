@@ -1,25 +1,11 @@
 === YAHOO ===
-MIN @ NE +4.5
-KC @ CIN +2.5
-ATL @ CLE -4
-TEN @ DET -8
-CHI @ MIA +16.5
-DEN @ NYJ +2.5
-IND @ PHI -2.5
-HOU @ WAS +2.5
-NO @ CAR -5.5
-TB @ BAL -2.5
-LAC @ LV -3
-LAR @ SF -6
-NYG @ SEA -7
-BUF @ GB +2.5
-PIT @ JAX -6.5
+
 
 === DRAFTKINGS ===
 ATL @ CLE -3
 TB @ BAL -2.5
 NO @ CAR -5.5
-CHI @ MIA +15.5
+CHI @ MIA +16.5
 KC @ CIN +2.5
 DEN @ NYJ +3
 TEN @ DET -9.5
@@ -27,9 +13,24 @@ HOU @ WAS +3
 IND @ PHI -3
 LAC @ LV -3
 LAR @ SF -5.5
-NYG @ SEA -8.5
+NYG @ SEA -9.5
 BUF @ GB +2.5
 PIT @ JAX -6.5
+SF @ LAC +13.5
+SEA @ PHI +7
+CHI @ BUF -1.5
+ATL @ WAS -5.5
+BAL @ PIT -2.5
+CIN @ CAR +3.5
+CLE @ NYG -3
+MIA @ GB -14.5
+JAX @ HOU +1.5
+IND @ TEN -2.5
+NO @ TB -6
+NYJ @ ARI +3
+DAL @ LAR -6.5
+DEN @ LV +4.5
+DET @ MIN -2.5
 
 === DVOA ===
 SF 38.8%
