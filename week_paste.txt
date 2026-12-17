@@ -17,7 +17,7 @@ DET @ MIN -4.5
 NE @ KC -10.5
 
 === DRAFTKINGS ===
-SF @ LAC +10.5
+SF @ LAC +10
 SEA @ PHI +11.5
 CHI @ BUF -3
 ATL @ WAS -5.5
@@ -25,7 +25,7 @@ BAL @ PIT -2.5
 CIN @ CAR +3.5
 CLE @ NYG -3
 MIA @ GB -13.5
-JAX @ HOU -3
+JAX @ HOU -2.5
 IND @ TEN +1.5
 NO @ TB -6.5
 NYJ @ ARI +5.5
