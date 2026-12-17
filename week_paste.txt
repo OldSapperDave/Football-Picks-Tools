@@ -1,5 +1,5 @@
 === YAHOO ===
-SF @ LAC +11.5
+SF @ LAC +10.5
 SEA @ PHI +11.5
 CHI @ BUF -2.5
 MIA @ GB -13.5
@@ -9,11 +9,11 @@ BAL @ PIT -2.5
 NO @ TB -6.5
 ATL @ WAS -5.5
 CIN @ CAR +3.5
-JAX @ HOU -1.5
-NYJ @ ARI +3.5
+JAX @ HOU -3.5
+NYJ @ ARI +4.5
 DEN @ LV +6.5
 DAL @ LAR -3.5
-DET @ MIN -3.5
+DET @ MIN -4.5
 NE @ KC -10.5
 
 === DRAFTKINGS ===
@@ -25,12 +25,12 @@ BAL @ PIT -2.5
 CIN @ CAR +3.5
 CLE @ NYG -3
 MIA @ GB -13.5
-JAX @ HOU -3.5
-IND @ TEN -1.5
+JAX @ HOU -3
+IND @ TEN +1.5
 NO @ TB -6.5
-NYJ @ ARI +4.5
+NYJ @ ARI +5.5
 DAL @ LAR -3.5
-DEN @ LV +6.5
+DEN @ LV +7
 DET @ MIN -4.5
 NE @ KC -10.5
 
