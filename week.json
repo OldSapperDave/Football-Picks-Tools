@@ -19,56 +19,56 @@
   },
   "yahoo_pick_pct": {
     "SF@LAC": {
-      "SF": 67,
-      "LAC": 33
+      "SF": 66,
+      "LAC": 34
     },
     "SEA@PHI": {
-      "SEA": 73,
-      "PHI": 27
+      "SEA": 71,
+      "PHI": 29
     },
     "CHI@BUF": {
-      "CHI": 35,
-      "BUF": 65
+      "CHI": 36,
+      "BUF": 64
     },
     "MIA@GB": {
-      "MIA": 32,
-      "GB": 68
+      "MIA": 33,
+      "GB": 67
     },
     "IND@TEN": {
-      "IND": 46,
-      "TEN": 54
+      "IND": 45,
+      "TEN": 55
     },
     "CLE@NYG": {
       "CLE": 61,
       "NYG": 39
     },
     "BAL@PIT": {
-      "BAL": 25,
-      "PIT": 75
+      "BAL": 24,
+      "PIT": 76
     },
     "NO@TB": {
-      "NO": 25,
-      "TB": 75
+      "NO": 27,
+      "TB": 73
     },
     "ATL@WAS": {
       "ATL": 18,
       "WAS": 82
     },
     "CIN@CAR": {
-      "CIN": 71,
-      "CAR": 29
+      "CIN": 72,
+      "CAR": 28
     },
     "JAX@HOU": {
-      "JAX": 75,
-      "HOU": 25
+      "JAX": 67,
+      "HOU": 33
     },
     "NYJ@ARI": {
-      "NYJ": 55,
-      "ARI": 45
+      "NYJ": 56,
+      "ARI": 44
     },
     "DEN@LV": {
-      "DEN": 76,
-      "LV": 24
+      "DEN": 77,
+      "LV": 23
     },
     "DAL@LAR": {
       "DAL": 26,
@@ -79,20 +79,19 @@
       "MIN": 37
     },
     "NE@KC": {
-      "NE": 52,
-      "KC": 48
+      "NE": 53,
+      "KC": 47
     }
   },
   "dk": {
-    "SF@LAC": 10.0,
     "SEA@PHI": 11.5,
     "CHI@BUF": -3.0,
     "ATL@WAS": -5.5,
     "BAL@PIT": -2.5,
     "CIN@CAR": 3.5,
     "CLE@NYG": -3.0,
-    "MIA@GB": -13.5,
-    "JAX@HOU": -2.5,
+    "MIA@GB": -14.0,
+    "JAX@HOU": -4.5,
     "IND@TEN": 1.5,
     "NO@TB": -6.5,
     "NYJ@ARI": 5.5,
@@ -102,16 +101,15 @@
     "NE@KC": -10.5
   },
   "consensus": {
-    "SF@LAC": 10.5,
     "SEA@PHI": 11.5,
-    "CHI@BUF": -3.0,
+    "CHI@BUF": -3.5,
     "ATL@WAS": -5.5,
     "BAL@PIT": -2.5,
     "CIN@CAR": 3.5,
     "CLE@NYG": -3.0,
-    "MIA@GB": -13.5,
-    "JAX@HOU": -2.5,
-    "IND@TEN": 1.0,
+    "MIA@GB": -14.0,
+    "JAX@HOU": -4.0,
+    "IND@TEN": 1.5,
     "NO@TB": -6.5,
     "NYJ@ARI": 5.5,
     "DAL@LAR": -3.5,
@@ -120,25 +118,23 @@
     "NE@KC": -10.5
   },
   "pinnacle": {
-    "SF@LAC": 11.5,
     "SEA@PHI": 11.5,
-    "CHI@BUF": -3.0,
-    "ATL@WAS": -6.0,
+    "CHI@BUF": -3.5,
+    "ATL@WAS": -5.5,
     "BAL@PIT": -2.5,
     "CIN@CAR": 3.5,
     "CLE@NYG": -3.0,
-    "MIA@GB": -13.5,
-    "JAX@HOU": -3.0,
+    "MIA@GB": -14.0,
+    "JAX@HOU": -4.0,
     "IND@TEN": 1.0,
     "NO@TB": -6.5,
-    "NYJ@ARI": 5.0,
+    "NYJ@ARI": 5.5,
     "DAL@LAR": -3.5,
     "DEN@LV": 7.0,
     "DET@MIN": -4.5,
     "NE@KC": -10.5
   },
   "kickoff": {
-    "SF@LAC": "2026-12-18T01:15:00Z",
     "SEA@PHI": "2026-12-19T22:00:00Z",
     "CHI@BUF": "2026-12-20T01:20:00Z",
     "ATL@WAS": "2026-12-20T18:00:00Z",
@@ -156,20 +152,19 @@
     "NE@KC": "2026-12-22T01:15:00Z"
   },
   "totals": {
-    "SF@LAC": 50.5,
     "SEA@PHI": 39.0,
-    "CHI@BUF": 56.5,
+    "CHI@BUF": 56.0,
     "ATL@WAS": 41.5,
     "BAL@PIT": 39.5,
     "CIN@CAR": 56.0,
     "CLE@NYG": 41.5,
     "MIA@GB": 42.5,
-    "JAX@HOU": 42.5,
+    "JAX@HOU": 40.5,
     "IND@TEN": 48.0,
     "NO@TB": 42.5,
     "NYJ@ARI": 43.5,
     "DAL@LAR": 51.5,
-    "DEN@LV": 45.0,
+    "DEN@LV": 45.5,
     "DET@MIN": 45.0,
     "NE@KC": 37.5
   },
@@ -223,9 +218,9 @@
     "DAL@LAR": -6.0,
     "DEN@LV": 7.5,
     "DET@MIN": -3.0,
-    "NE@KC": -9.5
+    "NE@KC": -9.0
   },
-  "pulled_at": "2026-12-17 17:23",
+  "pulled_at": "2026-12-19 16:08",
   "yahoo_source": "league page (cookie)",
   "dvoa_season": "2026"
 }

@@ -95,25 +95,9 @@ matchup information
 San Francisco
 	
 	vs	
-	@Los Angeles (LAC)	12.5	11.5	10.5	10.5	Thu 12/17 08:15 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
+	@Los Angeles (LAC)	12.5	11.5	10.5	10.5	
+Correct
+SF 31, LAC 21	5
 
 matchup information
 	
@@ -489,7 +473,7 @@ matchup information
 15
 16
 
-Bold = Winning Team (Spread)	TOTAL POINTS	0
+Bold = Winning Team (Spread)	TOTAL POINTS	5
 Tiebreaker 1 Deadline Mon, Dec 21 8:10 pm EST (NE@KC); Sun, Dec 20 8:20 pm EST (DET@MIN)
 
 Predict the scores for these games:
@@ -497,75 +481,8 @@ Predict the scores for these games:
 New England		@		Kansas City
 Detroit		@		Minnesota
 Tiebreaker 2 Deadline Thu, Dec 17 8:10 pm EST
-Who will score the MOST points this week?	
-Select Team
-Arizona
-Atlanta
-Baltimore
-Buffalo
-Carolina
-Chicago
-Cincinnati
-Cleveland
-Dallas
-Denver
-Detroit
-Green Bay
-Houston
-Indianapolis
-Jacksonville
-Kansas City
-Las Vegas
-Los Angeles (LAC)
-Los Angeles (LAR)
-Miami
-Minnesota
-New England
-New Orleans
-New York (NYG)
-New York (NYJ)
-Philadelphia
-Pittsburgh
-San Francisco
-Seattle
-Tampa Bay
-Tennessee
-Washington
-
-Who will score the FEWEST points this week?	
-Select Team
-Arizona
-Atlanta
-Baltimore
-Buffalo
-Carolina
-Chicago
-Cincinnati
-Cleveland
-Dallas
-Denver
-Detroit
-Green Bay
-Houston
-Indianapolis
-Jacksonville
-Kansas City
-Las Vegas
-Los Angeles (LAC)
-Los Angeles (LAR)
-Miami
-Minnesota
-New England
-New Orleans
-New York (NYG)
-New York (NYJ)
-Philadelphia
-Pittsburgh
-San Francisco
-Seattle
-Tampa Bay
-Tennessee
-Washington
+Who will score the MOST points this week?	Cincinnati
+Who will score the FEWEST points this week?	Atlanta
 
 Deadline: 5 minutes before each game
 
@@ -573,48 +490,48 @@ Save Picks Cancel
 
 My Score
 Week 15
-NA
-0-0
+5 pts
+1-0
 Total Points
-778 pts
+783 pts
 Rank
-4/10
+5/10
 W-L
-98-105
+99-105
 Pick Distribution - Week 15
 Game	Pick Distribution
-San Francisco (-10.5)	67%	 
-@ Los Angeles (LAC)	33%	 
-Seattle (-11.5)	73%	 
-@ Philadelphia	27%	 
-@ Buffalo (-2.5)	65%	 
-Chicago	35%	 
-@ Green Bay (-13.5)	68%	 
-Miami	32%	 
-@ Tennessee (-1.5)	54%	 
-Indianapolis	46%	 
+San Francisco (-10.5)	66%	 
+@ Los Angeles (LAC)	34%	 
+Seattle (-11.5)	71%	 
+@ Philadelphia	29%	 
+@ Buffalo (-2.5)	64%	 
+Chicago	36%	 
+@ Green Bay (-13.5)	67%	 
+Miami	33%	 
+@ Tennessee (-1.5)	55%	 
+Indianapolis	45%	 
 @ New York (NYG) (-2.5)	39%	 
 Cleveland	61%	 
-@ Pittsburgh (-2.5)	75%	 
-Baltimore	25%	 
-@ Tampa Bay (-6.5)	75%	 
-New Orleans	25%	 
+@ Pittsburgh (-2.5)	76%	 
+Baltimore	24%	 
+@ Tampa Bay (-6.5)	73%	 
+New Orleans	27%	 
 @ Washington (-5.5)	82%	 
 Atlanta	18%	 
-Cincinnati (-3.5)	71%	 
-@ Carolina	29%	 
-@ Houston (-3.5)	25%	 
-Jacksonville	75%	 
-New York (NYJ) (-4.5)	55%	 
-@ Arizona	45%	 
-Denver (-6.5)	76%	 
-@ Las Vegas	24%	 
+Cincinnati (-3.5)	72%	 
+@ Carolina	28%	 
+@ Houston (-3.5)	33%	 
+Jacksonville	67%	 
+New York (NYJ) (-4.5)	56%	 
+@ Arizona	44%	 
+Denver (-6.5)	77%	 
+@ Las Vegas	23%	 
 @ Los Angeles (LAR) (-3.5)	74%	 
 Dallas	26%	 
 @ Minnesota (-4.5)	37%	 
 Detroit	63%	 
-@ Kansas City (-10.5)	48%	 
-New England	52%	 
+@ Kansas City (-10.5)	47%	 
+New England	53%	 
 Strategy Tips from PoolGenius
 Week 15 pick analysis
 How to win pick'em pools
@@ -622,7 +539,7 @@ What winning entries look like
 Why pool size matters
 Weekly vs. season-long strategy
 FREE TRIAL: Expert pick'em picks »
-Yahoo! Sports - NBC Sports Network. - Feedback - Terms and Privacy Policy - Your Privacy Choices - CA Privacy Notice  - About Our Ads - Help
+Yahoo! Sports - NBC Sports Network. - Feedback - Terms and Privacy Policy - Privacy Dashboard  - About Our Ads - Help
 
 Certain Data by Sportradar and Rotowire
 
