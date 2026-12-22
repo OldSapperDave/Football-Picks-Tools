@@ -50,11 +50,11 @@ Playoffs:
 3
 4
 Status
-COMPLETE
+INCOMPLETE
 Picks Saved
-16 of 16
+0 of 16
 Tiebreakers
-Entered
+Not Entered
 Available Confidence Points
 1
 2
@@ -92,19 +92,10 @@ Underdog
 
 matchup information
 	
-San Francisco
+Houston
 	
 	vs	
-	@Los Angeles (LAC)	12.5	11.5	10.5	10.5	
-Correct
-SF 31, LAC 21	5
-
-matchup information
-	
-Seattle
-	
-	vs	
-	@Philadelphia	9.5	11.5	11.5	11.5	Sat 12/19 05:00 PM	
+	@Philadelphia	6.5	7.0	--	--	Thu 12/24 08:15 PM	
 -
 1
 2
@@ -126,10 +117,10 @@ Seattle
 
 matchup information
 	
-@Buffalo
+@Chicago
 	
 	vs	
-	Chicago	2.5	2.5	2.5	2.5	Sat 12/19 08:20 PM	
+	Green Bay	3.5	3.5	--	--	Fri 12/25 01:00 PM	
 -
 1
 2
@@ -151,10 +142,10 @@ matchup information
 
 matchup information
 	
-@Green Bay
+Buffalo
 	
 	vs	
-	Miami	13.5	13.5	13.5	13.5	Sun 12/20 01:00 PM	
+	@Denver	3.0	3.0	--	--	Fri 12/25 04:30 PM	
 -
 1
 2
@@ -176,10 +167,10 @@ matchup information
 
 matchup information
 	
-@Tennessee
+@Seattle
 	
 	vs	
-	Indianapolis	1.5	1.5	1.5	1.5	Sun 12/20 01:00 PM	
+	Los Angeles (LAR)	4.5	3.5	--	--	Fri 12/25 08:15 PM	
 -
 1
 2
@@ -201,210 +192,10 @@ matchup information
 
 matchup information
 	
-@New York (NYG)
+@Indianapolis
 	
 	vs	
-	Cleveland	2.5	2.5	2.5	2.5	Sun 12/20 01:00 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-@Pittsburgh
-	
-	vs	
-	Baltimore	3.0	2.5	2.5	2.5	Sun 12/20 01:00 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-@Tampa Bay
-	
-	vs	
-	New Orleans	6.5	6.5	6.5	6.5	Sun 12/20 01:00 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-@Washington
-	
-	vs	
-	Atlanta	5.5	5.5	5.5	5.5	Sun 12/20 01:00 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-Cincinnati
-	
-	vs	
-	@Carolina	3.5	3.5	3.5	3.5	Sun 12/20 01:00 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-@Houston
-	
-	vs	
-	Jacksonville	-2.5	1.5	3.5	3.5	Sun 12/20 01:00 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-New York (NYJ)
-	
-	vs	
-	@Arizona	3.5	3.5	4.5	4.5	Sun 12/20 04:05 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-Denver
-	
-	vs	
-	@Las Vegas	5.5	6.5	6.5	6.5	Sun 12/20 04:25 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-
-matchup information
-	
-@Los Angeles (LAR)
-	
-	vs	
-	Dallas	4.5	3.5	3.5	3.5	Sun 12/20 04:25 PM	
+	Cincinnati	Off (0)	Off (0)	--	--	Sat 12/26 04:30 PM	
 -
 1
 2
@@ -429,7 +220,7 @@ matchup information
 @Minnesota
 	
 	vs	
-	Detroit	3.5	3.5	4.5	4.5	Sun 12/20 08:20 PM	
+	Washington	Off (0)	Off (0)	--	--	Sat 12/26 08:00 PM	
 -
 1
 2
@@ -451,10 +242,10 @@ matchup information
 
 matchup information
 	
-@Kansas City
+Tampa Bay
 	
 	vs	
-	New England	10.5	10.5	10.5	10.5	Mon 12/21 08:15 PM	
+	@Atlanta	2.5	3.0	--	--	Sun 12/27 01:00 PM	
 -
 1
 2
@@ -473,73 +264,365 @@ matchup information
 15
 16
 
-Bold = Winning Team (Spread)	TOTAL POINTS	5
-Tiebreaker 1 Deadline Mon, Dec 21 8:10 pm EST (NE@KC); Sun, Dec 20 8:20 pm EST (DET@MIN)
+
+matchup information
+	
+Los Angeles (LAC)
+	
+	vs	
+	@Miami	4.5	4.5	--	--	Sun 12/27 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+@New Orleans
+	
+	vs	
+	Arizona	5.5	6.0	--	--	Sun 12/27 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+@New York (NYJ)
+	
+	vs	
+	New England	3.0	1.5	--	--	Sun 12/27 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+Carolina
+	
+	vs	
+	@Pittsburgh	2.0	3.0	--	--	Sun 12/27 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+@Baltimore
+	
+	vs	
+	Cleveland	2.5	2.5	--	--	Sun 12/27 01:00 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+@Las Vegas
+	
+	vs	
+	Tennessee	2.5	2.5	--	--	Sun 12/27 04:05 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+San Francisco
+	
+	vs	
+	@Kansas City	2.5	3.0	--	--	Sun 12/27 04:25 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+Jacksonville
+	
+	vs	
+	@Dallas	3.5	3.5	--	--	Sun 12/27 08:20 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+
+matchup information
+	
+@Detroit
+	
+	vs	
+	New York (NYG)	6.5	6.0	--	--	Mon 12/28 08:15 PM	
+-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+Bold = Winning Team (Spread)	TOTAL POINTS	0
+Tiebreaker 1 Deadline Mon, Dec 28 8:10 pm EST (NYG@DET); Sun, Dec 27 8:20 pm EST (JAX@DAL)
 
 Predict the scores for these games:
 
-New England		@		Kansas City
-Detroit		@		Minnesota
-Tiebreaker 2 Deadline Thu, Dec 17 8:10 pm EST
-Who will score the MOST points this week?	Cincinnati
-Who will score the FEWEST points this week?	Atlanta
+New York (NYG)		@		Detroit
+Jacksonville		@		Dallas
+Tiebreaker 2 Deadline Thu, Dec 24 8:10 pm EST
+Who will score the MOST points this week?	
+Select Team
+Arizona
+Atlanta
+Baltimore
+Buffalo
+Carolina
+Chicago
+Cincinnati
+Cleveland
+Dallas
+Denver
+Detroit
+Green Bay
+Houston
+Indianapolis
+Jacksonville
+Kansas City
+Las Vegas
+Los Angeles (LAC)
+Los Angeles (LAR)
+Miami
+Minnesota
+New England
+New Orleans
+New York (NYG)
+New York (NYJ)
+Philadelphia
+Pittsburgh
+San Francisco
+Seattle
+Tampa Bay
+Tennessee
+Washington
+
+Who will score the FEWEST points this week?	
+Select Team
+Arizona
+Atlanta
+Baltimore
+Buffalo
+Carolina
+Chicago
+Cincinnati
+Cleveland
+Dallas
+Denver
+Detroit
+Green Bay
+Houston
+Indianapolis
+Jacksonville
+Kansas City
+Las Vegas
+Los Angeles (LAC)
+Los Angeles (LAR)
+Miami
+Minnesota
+New England
+New Orleans
+New York (NYG)
+New York (NYJ)
+Philadelphia
+Pittsburgh
+San Francisco
+Seattle
+Tampa Bay
+Tennessee
+Washington
 
 Deadline: 5 minutes before each game
 
 Save Picks Cancel
 
 My Score
-Week 15
-5 pts
-1-0
+Week 16
+NA
+0-0
 Total Points
-783 pts
+882 pts
 Rank
-5/10
+3/10
 W-L
-99-105
-Pick Distribution - Week 15
+109-110
+Pick Distribution - Week 16
 Game	Pick Distribution
-San Francisco (-10.5)	66%	 
-@ Los Angeles (LAC)	34%	 
-Seattle (-11.5)	71%	 
-@ Philadelphia	29%	 
-@ Buffalo (-2.5)	64%	 
-Chicago	36%	 
-@ Green Bay (-13.5)	67%	 
-Miami	33%	 
-@ Tennessee (-1.5)	55%	 
-Indianapolis	45%	 
-@ New York (NYG) (-2.5)	39%	 
-Cleveland	61%	 
-@ Pittsburgh (-2.5)	76%	 
-Baltimore	24%	 
-@ Tampa Bay (-6.5)	73%	 
-New Orleans	27%	 
-@ Washington (-5.5)	82%	 
-Atlanta	18%	 
-Cincinnati (-3.5)	72%	 
-@ Carolina	28%	 
-@ Houston (-3.5)	33%	 
-Jacksonville	67%	 
-New York (NYJ) (-4.5)	56%	 
-@ Arizona	44%	 
-Denver (-6.5)	77%	 
-@ Las Vegas	23%	 
-@ Los Angeles (LAR) (-3.5)	74%	 
-Dallas	26%	 
-@ Minnesota (-4.5)	37%	 
-Detroit	63%	 
-@ Kansas City (-10.5)	47%	 
-New England	53%	 
+Houston (-7.0)	43%	 
+@ Philadelphia	57%	 
+@ Chicago (-3.5)	78%	 
+Green Bay	22%	 
+Buffalo (-3.0)	71%	 
+@ Denver	29%	 
+@ Seattle (-3.5)	68%	 
+Los Angeles (LAR)	32%	 
+@ Indianapolis (Off)	12%	 
+Cincinnati	88%	 
+@ Minnesota (Off)	89%	 
+Washington	11%	 
+Tampa Bay (-3.0)	50%	 
+@ Atlanta	50%	 
+Los Angeles (LAC) (-4.5)	58%	 
+@ Miami	42%	 
+@ New Orleans (-6.0)	77%	 
+Arizona	23%	 
+@ New York (NYJ) (-1.5)	25%	 
+New England	75%	 
+Carolina (-3.0)	70%	 
+@ Pittsburgh	30%	 
+@ Baltimore (-2.5)	31%	 
+Cleveland	69%	 
+@ Las Vegas (-2.5)	74%	 
+Tennessee	26%	 
+San Francisco (-3.0)	73%	 
+@ Kansas City	28%	 
+Jacksonville (-3.5)	74%	 
+@ Dallas	26%	 
+@ Detroit (-6.0)	79%	 
+New York (NYG)	21%	 
 Strategy Tips from PoolGenius
-Week 15 pick analysis
+Week 16 pick analysis
 How to win pick'em pools
 What winning entries look like
 Why pool size matters
 Weekly vs. season-long strategy
 FREE TRIAL: Expert pick'em picks »
-Yahoo! Sports - NBC Sports Network. - Feedback - Terms and Privacy Policy - Privacy Dashboard  - About Our Ads - Help
+Yahoo! Sports - NBC Sports Network. - Feedback - Terms and Privacy Policy - Your Privacy Choices  - About Our Ads - Help
 
 Certain Data by Sportradar and Rotowire
 
