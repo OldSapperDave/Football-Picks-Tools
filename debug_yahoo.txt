@@ -50,11 +50,11 @@ Playoffs:
 3
 4
 Status
-INCOMPLETE
+COMPLETE
 Picks Saved
-0 of 16
+16 of 16
 Tiebreakers
-Not Entered
+Entered
 Available Confidence Points
 1
 2
@@ -95,7 +95,7 @@ matchup information
 Houston
 	
 	vs	
-	@Philadelphia	6.5	7.0	--	--	Thu 12/24 08:15 PM	
+	@Philadelphia	6.5	7.0	7.0	7.0	Thu 12/24 08:15 PM	
 -
 1
 2
@@ -120,7 +120,7 @@ matchup information
 @Chicago
 	
 	vs	
-	Green Bay	3.5	3.5	--	--	Fri 12/25 01:00 PM	
+	Green Bay	3.5	3.5	3.5	3.5	Fri 12/25 01:00 PM	
 -
 1
 2
@@ -145,7 +145,7 @@ matchup information
 Buffalo
 	
 	vs	
-	@Denver	3.0	3.0	--	--	Fri 12/25 04:30 PM	
+	@Denver	3.0	3.0	3.0	3.0	Fri 12/25 04:30 PM	
 -
 1
 2
@@ -170,7 +170,7 @@ matchup information
 @Seattle
 	
 	vs	
-	Los Angeles (LAR)	4.5	3.5	--	--	Fri 12/25 08:15 PM	
+	Los Angeles (LAR)	4.5	3.5	3.5	3.5	Fri 12/25 08:15 PM	
 -
 1
 2
@@ -192,10 +192,10 @@ matchup information
 
 matchup information
 	
-@Indianapolis
+Cincinnati
 	
 	vs	
-	Cincinnati	Off (0)	Off (0)	--	--	Sat 12/26 04:30 PM	
+	@Indianapolis	Off (0)	7.5	7.5	7.5	Sat 12/26 04:30 PM	
 -
 1
 2
@@ -220,7 +220,7 @@ matchup information
 @Minnesota
 	
 	vs	
-	Washington	Off (0)	Off (0)	--	--	Sat 12/26 08:00 PM	
+	Washington	Off (0)	6.5	6.5	6.5	Sat 12/26 08:00 PM	
 -
 1
 2
@@ -245,7 +245,7 @@ matchup information
 Tampa Bay
 	
 	vs	
-	@Atlanta	2.5	3.0	--	--	Sun 12/27 01:00 PM	
+	@Atlanta	2.5	3.0	3.0	3.0	Sun 12/27 01:00 PM	
 -
 1
 2
@@ -270,7 +270,7 @@ matchup information
 Los Angeles (LAC)
 	
 	vs	
-	@Miami	4.5	4.5	--	--	Sun 12/27 01:00 PM	
+	@Miami	4.5	4.5	4.5	4.5	Sun 12/27 01:00 PM	
 -
 1
 2
@@ -295,7 +295,7 @@ matchup information
 @New Orleans
 	
 	vs	
-	Arizona	5.5	6.0	--	--	Sun 12/27 01:00 PM	
+	Arizona	5.5	6.5	6.5	6.5	Sun 12/27 01:00 PM	
 -
 1
 2
@@ -320,7 +320,7 @@ matchup information
 @New York (NYJ)
 	
 	vs	
-	New England	3.0	1.5	--	--	Sun 12/27 01:00 PM	
+	New England	3.0	2.5	2.5	2.5	Sun 12/27 01:00 PM	
 -
 1
 2
@@ -345,7 +345,7 @@ matchup information
 Carolina
 	
 	vs	
-	@Pittsburgh	2.0	3.0	--	--	Sun 12/27 01:00 PM	
+	@Pittsburgh	2.0	3.0	3.0	3.0	Sun 12/27 01:00 PM	
 -
 1
 2
@@ -370,7 +370,7 @@ matchup information
 @Baltimore
 	
 	vs	
-	Cleveland	2.5	2.5	--	--	Sun 12/27 01:00 PM	
+	Cleveland	2.5	2.5	2.5	2.5	Sun 12/27 01:00 PM	
 -
 1
 2
@@ -395,7 +395,7 @@ matchup information
 @Las Vegas
 	
 	vs	
-	Tennessee	2.5	2.5	--	--	Sun 12/27 04:05 PM	
+	Tennessee	2.5	2.5	2.5	2.5	Sun 12/27 04:05 PM	
 -
 1
 2
@@ -420,7 +420,7 @@ matchup information
 San Francisco
 	
 	vs	
-	@Kansas City	2.5	3.0	--	--	Sun 12/27 04:25 PM	
+	@Kansas City	2.5	3.0	3.0	3.0	Sun 12/27 04:25 PM	
 -
 1
 2
@@ -445,7 +445,7 @@ matchup information
 Jacksonville
 	
 	vs	
-	@Dallas	3.5	3.5	--	--	Sun 12/27 08:20 PM	
+	@Dallas	3.5	3.5	3.5	3.5	Sun 12/27 08:20 PM	
 -
 1
 2
@@ -470,7 +470,7 @@ matchup information
 @Detroit
 	
 	vs	
-	New York (NYG)	6.5	6.0	--	--	Mon 12/28 08:15 PM	
+	New York (NYG)	6.5	5.5	5.5	5.5	Mon 12/28 08:15 PM	
 -
 1
 2
@@ -583,38 +583,38 @@ W-L
 109-110
 Pick Distribution - Week 16
 Game	Pick Distribution
-Houston (-7.0)	43%	 
-@ Philadelphia	57%	 
-@ Chicago (-3.5)	78%	 
-Green Bay	22%	 
-Buffalo (-3.0)	71%	 
-@ Denver	29%	 
+Houston (-7.0)	47%	 
+@ Philadelphia	53%	 
+@ Chicago (-3.5)	75%	 
+Green Bay	25%	 
+Buffalo (-3.0)	72%	 
+@ Denver	28%	 
 @ Seattle (-3.5)	68%	 
 Los Angeles (LAR)	32%	 
-@ Indianapolis (Off)	12%	 
-Cincinnati	88%	 
-@ Minnesota (Off)	89%	 
-Washington	11%	 
-Tampa Bay (-3.0)	50%	 
-@ Atlanta	50%	 
-Los Angeles (LAC) (-4.5)	58%	 
-@ Miami	42%	 
-@ New Orleans (-6.0)	77%	 
-Arizona	23%	 
-@ New York (NYJ) (-1.5)	25%	 
-New England	75%	 
-Carolina (-3.0)	70%	 
-@ Pittsburgh	30%	 
-@ Baltimore (-2.5)	31%	 
-Cleveland	69%	 
-@ Las Vegas (-2.5)	74%	 
-Tennessee	26%	 
-San Francisco (-3.0)	73%	 
-@ Kansas City	28%	 
-Jacksonville (-3.5)	74%	 
-@ Dallas	26%	 
-@ Detroit (-6.0)	79%	 
-New York (NYG)	21%	 
+Cincinnati (-7.5)	79%	 
+@ Indianapolis	21%	 
+@ Minnesota (-6.5)	82%	 
+Washington	18%	 
+Tampa Bay (-3.0)	53%	 
+@ Atlanta	47%	 
+Los Angeles (LAC) (-4.5)	63%	 
+@ Miami	37%	 
+@ New Orleans (-6.5)	72%	 
+Arizona	28%	 
+@ New York (NYJ) (-2.5)	20%	 
+New England	80%	 
+Carolina (-3.0)	73%	 
+@ Pittsburgh	27%	 
+@ Baltimore (-2.5)	26%	 
+Cleveland	74%	 
+@ Las Vegas (-2.5)	75%	 
+Tennessee	25%	 
+San Francisco (-3.0)	76%	 
+@ Kansas City	24%	 
+Jacksonville (-3.5)	77%	 
+@ Dallas	23%	 
+@ Detroit (-5.5)	82%	 
+New York (NYG)	18%	 
 Strategy Tips from PoolGenius
 Week 16 pick analysis
 How to win pick'em pools

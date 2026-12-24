@@ -3,36 +3,36 @@ HOU @ PHI +7
 GB @ CHI -3.5
 BUF @ DEN +3
 LAR @ SEA -3.5
-CIN @ IND PK
-WAS @ MIN PK
+CIN @ IND +7.5
+WAS @ MIN -6.5
 TB @ ATL +3
 LAC @ MIA +4.5
-ARI @ NO -6
-NE @ NYJ -1.5
+ARI @ NO -6.5
+NE @ NYJ -2.5
 CAR @ PIT +3
 CLE @ BAL -2.5
 TEN @ LV -2.5
 SF @ KC +3
 JAX @ DAL +3.5
-NYG @ DET -6
+NYG @ DET -5.5
 
 === DRAFTKINGS ===
-HOU @ PHI +7
+HOU @ PHI +6.5
 GB @ CHI -3.5
 BUF @ DEN +3
 LAR @ SEA -3.5
-CIN @ IND +7
+CIN @ IND +7.5
 WAS @ MIN -7
 ARI @ NO -6.5
 TB @ ATL +3
 CLE @ BAL -3
 CAR @ PIT +3
 LAC @ MIA +4.5
-NE @ NYJ -1.5
-TEN @ LV -2.5
+NE @ NYJ -3
+TEN @ LV -3
 SF @ KC +3
 JAX @ DAL +3.5
-NYG @ DET -5.5
+NYG @ DET -6
 
 === DVOA ===
 SF 37.2%
