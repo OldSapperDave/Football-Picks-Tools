@@ -19,12 +19,12 @@
   },
   "yahoo_pick_pct": {
     "HOU@PHI": {
-      "HOU": 47,
-      "PHI": 53
+      "HOU": 49,
+      "PHI": 51
     },
     "GB@CHI": {
-      "GB": 25,
-      "CHI": 75
+      "GB": 27,
+      "CHI": 73
     },
     "BUF@DEN": {
       "BUF": 72,
@@ -35,24 +35,24 @@
       "SEA": 68
     },
     "CIN@IND": {
-      "CIN": 79,
-      "IND": 21
+      "CIN": 77,
+      "IND": 23
     },
     "WAS@MIN": {
-      "WAS": 18,
-      "MIN": 82
+      "WAS": 19,
+      "MIN": 81
     },
     "TB@ATL": {
-      "TB": 53,
-      "ATL": 47
+      "TB": 56,
+      "ATL": 44
     },
     "LAC@MIA": {
-      "LAC": 63,
-      "MIA": 37
+      "LAC": 64,
+      "MIA": 36
     },
     "ARI@NO": {
-      "ARI": 28,
-      "NO": 72
+      "ARI": 29,
+      "NO": 71
     },
     "NE@NYJ": {
       "NE": 80,
@@ -63,8 +63,8 @@
       "PIT": 27
     },
     "CLE@BAL": {
-      "CLE": 74,
-      "BAL": 26
+      "CLE": 75,
+      "BAL": 25
     },
     "TEN@LV": {
       "TEN": 25,
@@ -75,8 +75,8 @@
       "KC": 24
     },
     "JAX@DAL": {
-      "JAX": 77,
-      "DAL": 23
+      "JAX": 78,
+      "DAL": 22
     },
     "NYG@DET": {
       "NYG": 18,
@@ -84,29 +84,7 @@
     }
   },
   "dk": {
-    "HOU@PHI": 6.5,
-    "GB@CHI": -3.5,
-    "BUF@DEN": 3.0,
-    "LAR@SEA": -3.5,
-    "CIN@IND": 7.5,
-    "WAS@MIN": -7.0,
-    "ARI@NO": -6.5,
-    "TB@ATL": 3.0,
-    "CLE@BAL": -3.0,
-    "CAR@PIT": 3.0,
-    "LAC@MIA": 4.5,
-    "NE@NYJ": -3.0,
-    "TEN@LV": -3.0,
-    "SF@KC": 3.0,
-    "JAX@DAL": 3.5,
-    "NYG@DET": -6.0
-  },
-  "consensus": {
-    "HOU@PHI": 6.5,
-    "GB@CHI": -3.5,
-    "BUF@DEN": 3.0,
-    "LAR@SEA": -3.5,
-    "CIN@IND": 7.5,
+    "CIN@IND": 9.5,
     "WAS@MIN": -7.0,
     "ARI@NO": -6.5,
     "TB@ATL": 3.0,
@@ -115,16 +93,12 @@
     "LAC@MIA": 4.5,
     "NE@NYJ": -2.5,
     "TEN@LV": -3.0,
-    "SF@KC": 3.0,
-    "JAX@DAL": 4.0,
+    "SF@KC": 2.5,
+    "JAX@DAL": 3.5,
     "NYG@DET": -6.0
   },
-  "pinnacle": {
-    "HOU@PHI": 6.5,
-    "GB@CHI": -3.5,
-    "BUF@DEN": 3.0,
-    "LAR@SEA": -3.5,
-    "CIN@IND": 7.5,
+  "consensus": {
+    "CIN@IND": 9.5,
     "WAS@MIN": -7.0,
     "ARI@NO": -6.5,
     "TB@ATL": 3.0,
@@ -132,16 +106,26 @@
     "CAR@PIT": 3.0,
     "LAC@MIA": 4.0,
     "NE@NYJ": -2.5,
+    "TEN@LV": -3.0,
+    "SF@KC": 2.5,
+    "JAX@DAL": 4.0,
+    "NYG@DET": -6.0
+  },
+  "pinnacle": {
+    "CIN@IND": 10.0,
+    "WAS@MIN": -7.5,
+    "ARI@NO": -6.5,
+    "TB@ATL": 3.0,
+    "CLE@BAL": -3.0,
+    "CAR@PIT": 3.0,
+    "LAC@MIA": 4.0,
+    "NE@NYJ": -3.0,
     "TEN@LV": -2.5,
     "SF@KC": 3.0,
     "JAX@DAL": 3.5,
-    "NYG@DET": -5.5
+    "NYG@DET": -6.0
   },
   "kickoff": {
-    "HOU@PHI": "2026-12-25T01:15:00Z",
-    "GB@CHI": "2026-12-25T18:00:00Z",
-    "BUF@DEN": "2026-12-25T21:30:00Z",
-    "LAR@SEA": "2026-12-26T01:15:00Z",
     "CIN@IND": "2026-12-26T21:30:00Z",
     "WAS@MIN": "2026-12-27T01:00:00Z",
     "ARI@NO": "2026-12-27T18:00:00Z",
@@ -156,16 +140,12 @@
     "NYG@DET": "2026-12-29T01:15:00Z"
   },
   "totals": {
-    "HOU@PHI": 35.5,
-    "GB@CHI": 48.5,
-    "BUF@DEN": 52.5,
-    "LAR@SEA": 39.0,
-    "CIN@IND": 53.5,
-    "WAS@MIN": 42.5,
+    "CIN@IND": 54.0,
+    "WAS@MIN": 43.0,
     "ARI@NO": 44.5,
-    "TB@ATL": 42.5,
-    "CLE@BAL": 41.0,
-    "CAR@PIT": 43.0,
+    "TB@ATL": 41.5,
+    "CLE@BAL": 41.5,
+    "CAR@PIT": 42.5,
     "LAC@MIA": 41.5,
     "NE@NYJ": 41.0,
     "TEN@LV": 51.5,
@@ -208,24 +188,24 @@
     "MIA": -36.6
   },
   "ftn_proj": {
-    "HOU@PHI": 4.0,
+    "HOU@PHI": 6.0,
     "GB@CHI": -6.0,
     "BUF@DEN": -1.5,
     "LAR@SEA": -3.5,
     "CIN@IND": 9.0,
-    "WAS@MIN": -6.5,
-    "TB@ATL": 2.5,
-    "CAR@PIT": 3.5,
+    "WAS@MIN": -7.0,
+    "TB@ATL": 2.0,
+    "CAR@PIT": 4.0,
     "ARI@NO": -7.0,
-    "CLE@BAL": -4.5,
+    "CLE@BAL": -5.0,
     "LAC@MIA": -1.0,
-    "NE@NYJ": -3.5,
+    "NE@NYJ": -4.5,
     "TEN@LV": -3.0,
     "SF@KC": 1.5,
-    "JAX@DAL": 0.5,
+    "JAX@DAL": 1.0,
     "NYG@DET": -10.0
   },
-  "pulled_at": "2026-12-24 17:59",
+  "pulled_at": "2026-12-26 17:02",
   "yahoo_source": "league page (cookie)",
   "dvoa_season": "2026"
 }

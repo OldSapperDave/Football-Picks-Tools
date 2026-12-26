@@ -95,100 +95,36 @@ matchup information
 Houston
 	
 	vs	
-	@Philadelphia	6.5	7.0	7.0	7.0	Thu 12/24 08:15 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
+	@Philadelphia	6.5	7.0	7.0	7.0	
+Correct
+Hou 17, Phi 13	6
 
 matchup information
 	
 @Chicago
 	
 	vs	
-	Green Bay	3.5	3.5	3.5	3.5	Fri 12/25 01:00 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
+	Green Bay	3.5	3.5	3.5	3.5	
+Correct
+Chi 21, GB 19	2
 
 matchup information
 	
 Buffalo
 	
 	vs	
-	@Denver	3.0	3.0	3.0	3.0	Fri 12/25 04:30 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
+	@Denver	3.0	3.0	3.0	3.0	
+Incorrect
+Buf 24, Den 20	12
 
 matchup information
 	
 @Seattle
 	
 	vs	
-	Los Angeles (LAR)	4.5	3.5	3.5	3.5	Fri 12/25 08:15 PM	
--
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
+	Los Angeles (LAR)	4.5	3.5	3.5	3.5	
+Correct
+Sea 20, LAR 13	3
 
 matchup information
 	
@@ -489,7 +425,7 @@ matchup information
 15
 16
 
-Bold = Winning Team (Spread)	TOTAL POINTS	0
+Bold = Winning Team (Spread)	TOTAL POINTS	11
 Tiebreaker 1 Deadline Mon, Dec 28 8:10 pm EST (NYG@DET); Sun, Dec 27 8:20 pm EST (JAX@DAL)
 
 Predict the scores for these games:
@@ -497,75 +433,8 @@ Predict the scores for these games:
 New York (NYG)		@		Detroit
 Jacksonville		@		Dallas
 Tiebreaker 2 Deadline Thu, Dec 24 8:10 pm EST
-Who will score the MOST points this week?	
-Select Team
-Arizona
-Atlanta
-Baltimore
-Buffalo
-Carolina
-Chicago
-Cincinnati
-Cleveland
-Dallas
-Denver
-Detroit
-Green Bay
-Houston
-Indianapolis
-Jacksonville
-Kansas City
-Las Vegas
-Los Angeles (LAC)
-Los Angeles (LAR)
-Miami
-Minnesota
-New England
-New Orleans
-New York (NYG)
-New York (NYJ)
-Philadelphia
-Pittsburgh
-San Francisco
-Seattle
-Tampa Bay
-Tennessee
-Washington
-
-Who will score the FEWEST points this week?	
-Select Team
-Arizona
-Atlanta
-Baltimore
-Buffalo
-Carolina
-Chicago
-Cincinnati
-Cleveland
-Dallas
-Denver
-Detroit
-Green Bay
-Houston
-Indianapolis
-Jacksonville
-Kansas City
-Las Vegas
-Los Angeles (LAC)
-Los Angeles (LAR)
-Miami
-Minnesota
-New England
-New Orleans
-New York (NYG)
-New York (NYJ)
-Philadelphia
-Pittsburgh
-San Francisco
-Seattle
-Tampa Bay
-Tennessee
-Washington
+Who will score the MOST points this week?	Jacksonville
+Who will score the FEWEST points this week?	Washington
 
 Deadline: 5 minutes before each game
 
@@ -573,46 +442,46 @@ Save Picks Cancel
 
 My Score
 Week 16
-NA
-0-0
+11 pts
+3-1
 Total Points
-882 pts
+893 pts
 Rank
-3/10
+4/10
 W-L
-109-110
+112-111
 Pick Distribution - Week 16
 Game	Pick Distribution
-Houston (-7.0)	47%	 
-@ Philadelphia	53%	 
-@ Chicago (-3.5)	75%	 
-Green Bay	25%	 
+Houston (-7.0)	49%	 
+@ Philadelphia	51%	 
+@ Chicago (-3.5)	73%	 
+Green Bay	27%	 
 Buffalo (-3.0)	72%	 
 @ Denver	28%	 
 @ Seattle (-3.5)	68%	 
 Los Angeles (LAR)	32%	 
-Cincinnati (-7.5)	79%	 
-@ Indianapolis	21%	 
-@ Minnesota (-6.5)	82%	 
-Washington	18%	 
-Tampa Bay (-3.0)	53%	 
-@ Atlanta	47%	 
-Los Angeles (LAC) (-4.5)	63%	 
-@ Miami	37%	 
-@ New Orleans (-6.5)	72%	 
-Arizona	28%	 
+Cincinnati (-7.5)	77%	 
+@ Indianapolis	23%	 
+@ Minnesota (-6.5)	81%	 
+Washington	19%	 
+Tampa Bay (-3.0)	56%	 
+@ Atlanta	44%	 
+Los Angeles (LAC) (-4.5)	64%	 
+@ Miami	36%	 
+@ New Orleans (-6.5)	71%	 
+Arizona	29%	 
 @ New York (NYJ) (-2.5)	20%	 
 New England	80%	 
 Carolina (-3.0)	73%	 
 @ Pittsburgh	27%	 
-@ Baltimore (-2.5)	26%	 
-Cleveland	74%	 
+@ Baltimore (-2.5)	25%	 
+Cleveland	75%	 
 @ Las Vegas (-2.5)	75%	 
 Tennessee	25%	 
 San Francisco (-3.0)	76%	 
 @ Kansas City	24%	 
-Jacksonville (-3.5)	77%	 
-@ Dallas	23%	 
+Jacksonville (-3.5)	78%	 
+@ Dallas	22%	 
 @ Detroit (-5.5)	82%	 
 New York (NYG)	18%	 
 Strategy Tips from PoolGenius
@@ -622,7 +491,7 @@ What winning entries look like
 Why pool size matters
 Weekly vs. season-long strategy
 FREE TRIAL: Expert pick'em picks »
-Yahoo! Sports - NBC Sports Network. - Feedback - Terms and Privacy Policy - Your Privacy Choices  - About Our Ads - Help
+Yahoo! Sports - NBC Sports Network. - Feedback - Terms and Privacy Policy - Your Privacy Choices - CA Privacy Notice  - About Our Ads - Help
 
 Certain Data by Sportradar and Rotowire
 

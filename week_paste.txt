@@ -17,20 +17,16 @@ JAX @ DAL +3.5
 NYG @ DET -5.5
 
 === DRAFTKINGS ===
-HOU @ PHI +6.5
-GB @ CHI -3.5
-BUF @ DEN +3
-LAR @ SEA -3.5
-CIN @ IND +7.5
+CIN @ IND +9.5
 WAS @ MIN -7
 ARI @ NO -6.5
 TB @ ATL +3
 CLE @ BAL -3
 CAR @ PIT +3
 LAC @ MIA +4.5
-NE @ NYJ -3
+NE @ NYJ -2.5
 TEN @ LV -3
-SF @ KC +3
+SF @ KC +2.5
 JAX @ DAL +3.5
 NYG @ DET -6
 
