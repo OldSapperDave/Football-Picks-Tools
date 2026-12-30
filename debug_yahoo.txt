@@ -95,7 +95,7 @@ matchup information
 @Cincinnati
 	
 	vs	
-	Baltimore	7.5	8.5	--	--	Thu 12/31 08:15 PM	
+	Baltimore	7.5	9.5	10.5	--	Thu 12/31 08:15 PM	
 -
 1
 2
@@ -120,7 +120,7 @@ matchup information
 @Jacksonville
 	
 	vs	
-	Washington	Off (0)	Off (0)	--	--	Sat 01/02 04:30 PM	
+	Washington	Off (0)	6.5	6.5	--	Sat 01/02 04:30 PM	
 -
 1
 2
@@ -142,10 +142,10 @@ matchup information
 
 matchup information
 	
-@Los Angeles (LAC)
+Kansas City
 	
 	vs	
-	Kansas City	Off (0)	Off (0)	--	--	Sat 01/02 08:00 PM	
+	@Los Angeles (LAC)	Off (0)	7.5	7.5	--	Sat 01/02 08:00 PM	
 -
 1
 2
@@ -170,7 +170,7 @@ matchup information
 New Orleans
 	
 	vs	
-	@Atlanta	3.0	3.0	--	--	Sun 01/03 01:00 PM	
+	@Atlanta	3.0	3.0	3.0	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -195,7 +195,7 @@ matchup information
 @Cleveland
 	
 	vs	
-	Indianapolis	5.5	4.5	--	--	Sun 01/03 01:00 PM	
+	Indianapolis	5.5	4.5	4.5	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -220,7 +220,7 @@ matchup information
 @Dallas
 	
 	vs	
-	New York (NYG)	2.5	3.0	--	--	Sun 01/03 01:00 PM	
+	New York (NYG)	2.5	3.5	3.5	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -245,7 +245,7 @@ matchup information
 Pittsburgh
 	
 	vs	
-	@Tennessee	1.5	1.5	--	--	Sun 01/03 01:00 PM	
+	@Tennessee	1.5	1.5	2.5	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -270,7 +270,7 @@ matchup information
 Buffalo
 	
 	vs	
-	@Miami	14.5	17.0	--	--	Sun 01/03 01:00 PM	
+	@Miami	14.5	16.5	17.0	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -295,7 +295,7 @@ matchup information
 Minnesota
 	
 	vs	
-	@New York (NYJ)	3.5	4.5	--	--	Sun 01/03 01:00 PM	
+	@New York (NYJ)	3.5	4.5	4.5	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -320,7 +320,7 @@ matchup information
 Los Angeles (LAR)
 	
 	vs	
-	@Tampa Bay	3.5	3.5	--	--	Sun 01/03 01:00 PM	
+	@Tampa Bay	3.5	3.5	3.5	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -345,7 +345,7 @@ matchup information
 Seattle
 	
 	vs	
-	@Carolina	3.5	3.5	--	--	Sun 01/03 01:00 PM	
+	@Carolina	3.5	3.5	3.5	--	Sun 01/03 01:00 PM	
 -
 1
 2
@@ -370,7 +370,7 @@ matchup information
 Las Vegas
 	
 	vs	
-	@Arizona	5.5	5.5	--	--	Sun 01/03 04:05 PM	
+	@Arizona	5.5	5.5	6.0	--	Sun 01/03 04:05 PM	
 -
 1
 2
@@ -395,7 +395,7 @@ matchup information
 @Chicago
 	
 	vs	
-	Detroit	3.5	4.5	--	--	Sun 01/03 04:25 PM	
+	Detroit	3.5	4.5	5.5	--	Sun 01/03 04:25 PM	
 -
 1
 2
@@ -420,7 +420,7 @@ matchup information
 @San Francisco
 	
 	vs	
-	Philadelphia	17.5	17.5	--	--	Sun 01/03 04:25 PM	
+	Philadelphia	17.5	16.5	16.5	--	Sun 01/03 04:25 PM	
 -
 1
 2
@@ -445,7 +445,7 @@ matchup information
 Denver
 	
 	vs	
-	@New England	3.0	3.0	--	--	Sun 01/03 08:20 PM	
+	@New England	3.0	3.0	2.5	--	Sun 01/03 08:20 PM	
 -
 1
 2
@@ -470,7 +470,7 @@ matchup information
 @Green Bay
 	
 	vs	
-	Houston	3.5	3.5	--	--	Mon 01/04 08:15 PM	
+	Houston	3.5	3.5	3.5	--	Mon 01/04 08:15 PM	
 -
 1
 2
@@ -583,36 +583,36 @@ W-L
 118-117
 Pick Distribution - Week 17
 Game	Pick Distribution
-@ Cincinnati (-8.5)	71%	 
-Baltimore	29%	 
-@ Jacksonville (Off)	82%	 
-Washington	18%	 
-@ Los Angeles (LAC) (Off)	13%	 
-Kansas City	87%	 
-New Orleans (-3.0)	68%	 
-@ Atlanta	32%	 
-@ Cleveland (-4.5)	83%	 
-Indianapolis	17%	 
-@ Dallas (-3.0)	44%	 
-New York (NYG)	56%	 
-Pittsburgh (-1.5)	55%	 
-@ Tennessee	45%	 
-Buffalo (-17.0)	58%	 
-@ Miami	42%	 
+@ Cincinnati (-10.5)	63%	 
+Baltimore	37%	 
+@ Jacksonville (-6.5)	77%	 
+Washington	23%	 
+Kansas City (-7.5)	84%	 
+@ Los Angeles (LAC)	16%	 
+New Orleans (-3.0)	71%	 
+@ Atlanta	29%	 
+@ Cleveland (-4.5)	85%	 
+Indianapolis	15%	 
+@ Dallas (-3.5)	45%	 
+New York (NYG)	55%	 
+Pittsburgh (-2.5)	57%	 
+@ Tennessee	43%	 
+Buffalo (-17.0)	48%	 
+@ Miami	52%	 
 Minnesota (-4.5)	63%	 
 @ New York (NYJ)	37%	 
-Los Angeles (LAR) (-3.5)	68%	 
-@ Tampa Bay	32%	 
-Seattle (-3.5)	59%	 
-@ Carolina	41%	 
-Las Vegas (-5.5)	78%	 
-@ Arizona	22%	 
-@ Chicago (-4.5)	55%	 
-Detroit	45%	 
-@ San Francisco (-17.5)	54%	 
-Philadelphia	46%	 
-Denver (-3.0)	71%	 
-@ New England	29%	 
+Los Angeles (LAR) (-3.5)	71%	 
+@ Tampa Bay	29%	 
+Seattle (-3.5)	61%	 
+@ Carolina	39%	 
+Las Vegas (-6.0)	80%	 
+@ Arizona	20%	 
+@ Chicago (-5.5)	52%	 
+Detroit	48%	 
+@ San Francisco (-16.5)	52%	 
+Philadelphia	48%	 
+Denver (-2.5)	75%	 
+@ New England	25%	 
 @ Green Bay (-3.5)	86%	 
 Houston	14%	 
 Strategy Tips from PoolGenius
