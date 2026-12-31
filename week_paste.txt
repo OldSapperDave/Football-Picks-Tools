@@ -1,32 +1,17 @@
 === YAHOO ===
-BAL @ CIN -10.5
-WAS @ JAX -6.5
-KC @ LAC +7.5
-NO @ ATL +3
-IND @ CLE -4.5
-NYG @ DAL -3.5
-PIT @ TEN +2.5
-BUF @ MIA +17
-MIN @ NYJ +4.5
-LAR @ TB +3.5
-SEA @ CAR +3.5
-LV @ ARI +6
-DET @ CHI -5.5
-PHI @ SF -16.5
-DEN @ NE +2.5
-HOU @ GB -3.5
+
 
 === DRAFTKINGS ===
 BAL @ CIN -10.5
 WAS @ JAX -6.5
 KC @ LAC +7.5
-NO @ ATL +3
+NO @ ATL +2.5
 BUF @ MIA +16.5
 SEA @ CAR +3.5
-IND @ CLE -4.5
+IND @ CLE -6.5
 NYG @ DAL -3
 LAR @ TB +3.5
-MIN @ NYJ +4.5
+MIN @ NYJ +3.5
 PIT @ TEN +2.5
 LV @ ARI +5.5
 DET @ CHI -5.5
